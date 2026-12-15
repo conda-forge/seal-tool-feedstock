@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "0.12.1.post1"
+  version: "0.13.0"
 
 package:
   name: seal-tool
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/seal-tool/seal_tool-${{ version }}.tar.gz
-  sha256: f787308476ef7931c042642d0874dd2942997e6f1dcf5a432f9b27ad561d82a4
+  sha256: c3476661a7604b4e4faf7733a0b32e25111ce65837497ac7355f8208b90c69ce
 
 build:
   number: 0
